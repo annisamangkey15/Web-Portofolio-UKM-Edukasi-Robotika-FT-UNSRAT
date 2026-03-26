@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KRI - EURO FT-UNSRAT</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+  
+  <script>
+    // Menambahkan font 'Inter' sebagai font default Tailwind
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-white antialiased">
+
+  <article class="bg-white flex flex-col items-center relative w-full" data-name="kri">
+
+      <header class="relative shrink-0 w-full" data-name="Header 1">
+        <div class="flex items-center size-full">
+          <div class="flex flex-col md:flex-row items-center justify-between px-6 md:px-16 lg:px-[64px] py-[24px] relative w-full gap-4 md:gap-0">
+            <div class="flex-1">
+              <p class="leading-[1.1] font-black text-4xl md:text-[56px] text-black tracking-[-1.68px] text-center md:text-left">EURO FT-UNSRAT</p>
+            </div>
+            
+            <nav class="flex flex-wrap justify-center capitalize font-medium gap-[20px] md:gap-[40px] items-center text-[16px] text-black text-center" data-name="Nav">
+              <a href="index.html" class="leading-[1.45] whitespace-pre hover:text-blue-600 transition-all duration-300 transform hover:-translate-y-0.5">Beranda</a>
+              <a href="about.html" class="leading-[1.45] whitespace-pre hover:text-blue-600 transition-all duration-300 transform hover:-translate-y-0.5">Tentang</a>
+              <a href="divisi.html" class="leading-[1.45] whitespace-pre hover:text-blue-600 transition-all duration-300 transform hover:-translate-y-0.5">Divisi</a>
+              <a href="aktivitas.html" class="leading-[1.45] whitespace-pre hover:text-blue-600 transition-all duration-300 transform hover:-translate-y-0.5">Aktivitas</a>
+            </nav>
+          </div>
+        </div>
+      </header>
+    <header class="py-20 px-4 text-center" data-name="Header-Title">
+      <p class="text-lg font-medium text-gray-600">Galeri</p>
+      <h1 class="text-5xl md:text-6xl font-bold tracking-tight text-black mt-4">KRI</h1>
+      <p class="text-xl text-gray-600 mt-4">Kontes Robot Indonesia</p>
+    </header>
+
+    <section class="py-10 px-4 md:px-16 w-full max-w-6xl mx-auto" data-name="Image">
+      <img alt="Foto utama KRI" class="w-full h-auto aspect-video object-cover rounded-2xl shadow-lg" src="./assets/3a5e24a46851d7502592ba3433818be3987e27c0.png" />
+    </section>
+
+    <section class="py-16 px-4" data-name="TextBlock1">
+      <div class="max-w-4xl mx-auto flex flex-col gap-12">
+        
+        <div class="flex flex-col gap-4" data-name="Paragraph-ApaItu">
+          <h2 class="text-3xl font-semibold text-black tracking-tight">Apa itu KRI?</h2>
+          <p class="text-lg text-gray-700 leading-relaxed">
+            Kontes Robot Indonesia (KRI) adalah ajang kompetisi tahunan bagi mahasiswa perguruan tinggi di seluruh Indonesia untuk merancang dan merekayasa robot, yang diselenggarakan oleh Balai Pengembangan Talenta Indonesia (BPTI) melalui Pusat Prestasi Nasional (Puspresnas) di bawah Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-4" data-name="Paragraph-Tujuan">
+          <h2 class="text-3xl font-semibold text-black tracking-tight">Apa tujuan KRI?</h2>
+          <p class="text-lg text-gray-700 leading-relaxed">
+            KRI bertujuan mengembangkan talenta, kreativitas, dan kompetensi mahasiswa dalam bidang robotika, serta sebagai wadah untuk melestarikan budaya dan menciptakan inovasi teknologi masa depan. Kontes ini mempertandingkan berbagai divisi robot, seperti ABU Indonesia (KRAI), SAR (KRSRI), Sepak Bola (KRSBI Beroda dan Humanoid), Seni Tari (KRSTI), Tematik (KRTMI), dan Bawah Air (KRBAI).
+          </p>
+        </div>
+
+      </div>
+    </section>
+    <section class="py-20 px-4 w-full bg-gray-50" data-name="Quote-Gallery-2025">
+      <div class="max-w-4xl mx-auto flex flex-col items-center gap-12">
+        
+        <div class="text-center">
+          <p class="text-4xl font-bold text-black tracking-tight">GALERI</p>
+          <p class="text-2xl font-semibold text-gray-700 mt-2">KRI 2025</p>
+        </div>
+        
+        <div class="flex flex-col gap-8 w-full" data-name="Gallery">
+          <img alt="Galeri KRI 2025 Foto 1" class="w-full h-auto object-cover rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105" src="./assets/502d3654bc5ad6a2c8ccb439334ee88f334bfb85.png" />
+          <img alt="Galeri KRI 2025 Foto 2" class="w-full h-auto object-cover rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105" src="./assets/8f0a6bd32cc975ae9164bdd02fe8a6fa94119b29.png" />
+          <img alt="Galeri KRI 2025 Foto 3" class="w-full h-auto object-cover rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105" src="./assets/23af8bad11c03c6946a167d3e5bd51be7c4be5a8.png" />
+          <img alt="Galeri KRI 2025 Foto 4" class="w-full h-auto object-cover rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105" src="./assets/633ca354b39852ef43b832b6c5ac81bc99533399.png" />
+        </div>
+      </div>
+    </section>
+    <section class="py-20 px-4 w-full" data-name="Quote-Gallery-2024">
+      <div class="max-w-4xl mx-auto flex flex-col items-center gap-12">
+        
+        <div class="text-center">
+          <p class="text-2xl font-semibold text-gray-700">KRI 2024</p>
+        </div>
+        
+        <div class="flex flex-col gap-8 w-full" data-name="Gallery">
+          <img alt="Galeri KRI 2024 Foto 1" class="w-full h-auto object-cover rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105" src="./assets/4077ca05626a94049220834103628d2cf213bdba.png" />
+          <img alt="Galeri KRI 2024 Foto 2" class="w-full h-auto object-cover rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105" src="./assets/9f1f8ff201f9584a6524bde19e6be16f25d1bb96.png" />
+          <img alt="Galeri KRI 2024 Foto 3" class="w-full h-auto object-cover rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105" src="./assets/c68acfc8f5372ebf205128ffc2f7b700b9021601.png" />
+          <img alt="Galeri KRI 2024 Foto 4" class="w-full h-auto object-cover rounded-2xl shadow-lg transition-transform duration-300 hover:scale-105" src="./assets/5181e791064f25f1d99719178efe073a119f94c7.png" />
+        </div>
+      </div>
+    </section>
+<footer class="relative shrink-0 w-full" data-name="Logos 1">
+      <div class="flex flex-col items-center overflow-clip size-full">
+        <div class="flex flex-col gap-[32px] items-center px-6 md:px-[64px] py-[80px] relative w-full">
+          
+          <p class="font-medium text-[20px] text-gray-600 text-center tracking-[-0.1px] leading-[1.45]">Hubungi kami</p>
+          
+          <div class="flex items-center justify-center flex-wrap gap-8 md:gap-12">
+            <a href="robotika-ft@unsrat.ac.id" class="hover:opacity-75 transition-all duration-300 transform hover:scale-110">
+              <img alt="Logo 4" class="size-[67px]" src="./assets/4.png" />
+            </a>
+            <a href="https://www.instagram.com/eurounsrat/" class="hover:opacity-75 transition-all duration-300 transform hover:scale-110">
+              <img alt="Logo 3" class="h-[59px] w-[64px]" src="./assets/3.png" />
+            </a>
+            <a href="https://www.tiktok.com/eurounsrat" class="hover:opacity-75 transition-all duration-300 transform hover:scale-110">
+              <img alt="Logo 6" class="size-[63px]" src="./assets/6.png" />
+            </a>
+            <a href="https://www.linkedin.com/company/ukm-edukasi-robotika/" class="hover:opacity-75 transition-all duration-300 transform hover:scale-110">
+              <img alt="Logo 5" class="size-[63px]" src="./assets/5.png" />
+            </a>
+            <a href="https://www.youtube.com/@eurounsrat" class="hover:opacity-75 transition-all duration-300 transform hover:scale-110">
+              <img alt="Logo 7" class="h-[49px] w-[133px]" src="./assets/7.png" />
+            </a>
+          </div>
+          
+        </div>
+      </div>
+    </footer>
+    </article>
+  </body>
+</html>
